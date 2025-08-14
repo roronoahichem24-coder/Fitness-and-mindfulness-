@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fit & Mindful Life</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #f9fafb;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #16a085, #27ae60);
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background: #2c3e50;
+      padding: 0.8rem 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #1abc9c;
+    }
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1.5rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+    h2 {
+      color: #16a085;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 0.5rem;
+    }
+    ul {
+      line-height: 1.8;
+    }
+    .tip {
+      background: #ecf9f6;
+      padding: 1rem;
+      border-left: 4px solid #16a085;
+      margin-top: 1rem;
+      border-radius: 6px;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #2c3e50;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Fit & Mindful Life</h1>
+    <p>Train Smart • Eat Well • Live Mindfully</p>
+  </header>
+  <nav>
+    <a href="#train">Gym Training</a>
+    <a href="#nutrition">Nutrition & Fitness</a>
+    <a href="#mindfulness">Mindfulness</a>
+  </nav>  <section id="train">
+    <h2>How to Train in the Gym Based on Your Goal</h2>
+    <ul>
+      <li><strong>Build Muscle:</strong> Focus on compound lifts (bench press, squats, deadlifts), train 4–5 days/week, and progressively increase weight.</li>
+      <li><strong>Lose Fat:</strong> Combine strength training with HIIT cardio, aim for a calorie deficit, and keep workouts intense but short.</li>
+      <li><strong>Improve Endurance:</strong> Prioritize lighter weights with higher reps, include running, cycling, or rowing sessions.</li>
+    </ul>
+    <div class="tip">💡 Tip: Consistency is more important than perfection. Stick to your plan and track progress weekly.</div>
+  </section>  <section id="nutrition">
+    <h2>How to Stay Fit Using Your Nutrition</h2>
+    <ul>
+      <li>Eat a balanced plate: 40% veggies, 30% protein, 30% healthy carbs.</li>
+      <li>Stay hydrated: Aim for at least 2–3 liters of water daily.</li>
+      <li>Limit processed foods and added sugars.</li>
+      <li>Meal prep to avoid unhealthy last-minute choices.</li>
+    </ul>
+    <div class="tip">💡 Tip: Think of food as fuel — choose options that energize you and support your goals.</div>
+  </section>  <section id="mindfulness">
+    <h2>How to Be Mindful</h2>
+    <ul>
+      <li>Start your day with 5 minutes of deep breathing or meditation.</li>
+      <li>Practice gratitude by writing down 3 things you’re thankful for each day.</li>
+      <li>Take mindful breaks — step away from screens, stretch, and focus on your surroundings.</li>
+      <li>Listen more attentively in conversations, without planning your response.</li>
+    </ul>
+    <div class="tip">💡 Tip: Mindfulness is like a muscle — the more you practice, the stronger it gets.</div>
+  </section>  <footer>
+    <p>© 2025 Fit & Mindful Life | Designed for a stronger, healthier, and calmer you.</p>
+  </footer>
+</body>
+</html>
